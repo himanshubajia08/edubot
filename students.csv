@@ -1,0 +1,11 @@
+name,roll_no,course,fees,insem1,insem2,practical,endsem,syllabus,admission_date,contact,email
+Rahul Sharma,23BCA001,BCA,35000,12 Aug 2026,18 Sep 2026,10 Nov 2026,15 Dec 2026,Python|DBMS|Java|Web Development,10 Jul 2023,9876543210,rahul.sharma@example.com
+Priya Verma,23BCA002,BCA,35000,12 Aug 2026,18 Sep 2026,10 Nov 2026,15 Dec 2026,Python|DBMS|Java|Web Development,10 Jul 2023,9876543211,priya.verma@example.com
+Aman Gupta,23BCOM003,B.Com,28000,14 Aug 2026,20 Sep 2026,12 Nov 2026,18 Dec 2026,Accounts|Economics|Business Law|Taxation,15 Jul 2023,9876543212,aman.gupta@example.com
+Sneha Singh,23BTECH004,B.Tech CSE,65000,16 Aug 2026,22 Sep 2026,14 Nov 2026,20 Dec 2026,C++|DSA|OS|Computer Networks,20 Jul 2023,9876543213,sneha.singh@example.com
+Rohan Mehta,23BTECH005,B.Tech IT,62000,16 Aug 2026,22 Sep 2026,14 Nov 2026,20 Dec 2026,Python|AI|Cloud Computing|Networking,20 Jul 2023,9876543214,rohan.mehta@example.com
+Anjali Jain,23MBA006,MBA,75000,18 Aug 2026,24 Sep 2026,16 Nov 2026,22 Dec 2026,Marketing|Finance|HR|Operations,25 Jul 2023,9876543215,anjali.jain@example.com
+Karan Patel,23BBA007,BBA,32000,13 Aug 2026,19 Sep 2026,11 Nov 2026,17 Dec 2026,Management|Business Analytics|Economics,12 Jul 2023,9876543216,karan.patel@example.com
+Meera Joshi,23BCA008,BCA,35000,12 Aug 2026,18 Sep 2026,10 Nov 2026,15 Dec 2026,Python|DBMS|Java|Web Development,10 Jul 2023,9876543217,meera.joshi@example.com
+Arjun Kapoor,23BTECH009,B.Tech Mechanical,58000,17 Aug 2026,23 Sep 2026,15 Nov 2026,21 Dec 2026,Thermodynamics|CAD|Mechanics|Manufacturing,22 Jul 2023,9876543218,arjun.kapoor@example.com
+Neha Agarwal,23BPHARMA010,B.Pharma,54000,19 Aug 2026,25 Sep 2026,17 Nov 2026,23 Dec 2026,Pharmacology|Biochemistry|Anatomy,28 Jul 2023,9876543219,neha.agarwal@example.com
